@@ -1,0 +1,39 @@
+#dates { background: var(--off-white); }
+
+.dates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.date-card {
+  background: var(--white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.date-card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05); }
+
+.date-val { font-size: 18px; font-weight: 800; color: var(--black); margin-bottom: 4px; }
+.date-text { font-size: 14px; color: var(--gray-500); line-height: 1.5; }
+
+.date-card.highlight { border-color: var(--cyan); }
+.date-card.highlight .date-val { color: var(--cyan); }
+
+.date-card.conf { border-color: var(--gold); background: linear-gradient(135deg, rgba(255, 184, 0, 0.04), var(--white)); }
+.date-card.conf .date-val { color: var(--gold); }
+
+.date-badge {
+  display: inline-block;
+  font-size: 10px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 1px;
+  padding: 3px 8px; border-radius: 4px; margin-top: 10px;
+}
+
+.date-card.highlight .date-badge { background: rgba(0, 180, 216, 0.1); color: var(--cyan); }
+.date-card.conf .date-badge { background: rgba(255, 184, 0, 0.12); color: var(--dark-gold); }
+
+@media (max-width: 768px) { .dates-grid { grid-template-columns: 1fr; } }

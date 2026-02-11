@@ -1,0 +1,32 @@
+#collaborate { background: var(--white); }
+
+.collab-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.collab-card {
+  background: var(--off-white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius);
+  padding: 24px 16px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--black);
+  transition: all 0.25s;
+}
+
+.collab-card:hover {
+  background: var(--cyan);
+  color: var(--white);
+  border-color: var(--cyan);
+  transform: translateY(-3px);
+}
+
+.collab-card span { display: block; font-size: 24px; margin-bottom: 10px; }
+
+@media (max-width: 1024px) { .collab-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .collab-grid { grid-template-columns: 1fr; } }
