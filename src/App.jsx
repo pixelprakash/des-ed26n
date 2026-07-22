@@ -13,17 +13,8 @@ import Footer from './components/Footer'
 export default function App() {
   return (
     <>
-      <Navbar />
+     
       <Hero />
-      <Ticker />
-      <About />
-      <Themes />
-      <Format />
-      <Dates />
-      <Audience />
-      <Sponsors />
-      <Collaborate />
-      <Footer />
     </>
   )
 }
